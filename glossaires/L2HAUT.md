@@ -61,9 +61,9 @@ Plan :
 Bég. Dessin 1978, d'après CNRTL.
 
 **toreutique**, n. f. : art de travailler en relief (ciseler, graver, sculpter) les matières dures telles que les métaux, l'ivoire, le bois, le marbre, etc.<note info="CNRTL"/>
--->
 
 **émail**, n. m. : vernis constitué par un produit vitreux, coloré, fondu, puis solidifié, dont on recouvre certains objets pour les protéger ou les rendre brillants. *Objets émaillés, technique de l'émaillage*. Émail cloisonné : réalisé par ajout de pièces métalliques pour tracer les coutours. Émail champlevé : émail dont la platine a préalablement été creusée selon la forme du dessin pour y appliquer les couleurs à la plume.
+-->
 
 
 <a id='t2-1'/>
@@ -134,6 +134,9 @@ Pour aller plus loin, voir la ressource de l'IRHT, *Codicologica*, dir. D. Muz
 
 ## Liturgie
 
+**liturgie**, n. f. : ensemble ordonné des cérémonies et des prières composant le culte officiellement institué par l'Église.
+
+
 <!--
 
 **affusion**, n. f. : action de verser un liquide sur un corps quelconque. *Le baptême par affusion remplace le baptême par immersion*.
@@ -157,8 +160,6 @@ Pour aller plus loin, voir la ressource de l'IRHT, *Codicologica*, dir. D. Muz
 -->
 
 **fonts baptismaux**, n. m. : bassin placé sur un support dans lequel se trouve l'eau bénite dont on se sert pour baptiser<note info="CNRTL"/>. Différent de la cuve baptismale, dans laquelle on peut pratiquer l'immersion complète du corps.
-
-**liturgie**, n. f. : ensemble ordonné des cérémonies et des prières composant le culte officiellement institué par l'Église.
 
 ***pallium***, n. m. : écharpe blanche portée par les évêques, formant généralement un Y sur la poitrine.
 
@@ -207,7 +208,7 @@ Variante graphique : acheiropoiète<note info="DHAM"/>
 
 **christianisme**, n. m. : religion des chrétiens. **NB** : s'écrit sans majuscule et avec un seul *n*.
 
-**clergé**, n. m. : ensemble du personnel composant l'Église (religieux mais aussi laïcs au service de l'Église). Il se divise en deux catégories : le clergé séculier, qui vit dans le « siècle », c'est-à-dire parmi les laïcs au sein des villes et des villages (activité pastorale, culte au sein des paroisses) ; et le clergé régulier, qui vit sous une règle (monastique ou canoniale).
+**clergé**, n. m. : ensemble du personnel composant l'Église (religieux mais aussi laïcs au service de l'Église). Il se divise en deux catégories : le clergé séculier, qui vit dans le « siècle », c'est-à-dire parmi les laïcs au sein des villes et des villages (activité pastorale, culte au sein des paroisses) ; et le clergé régulier, qui vit cloîtré sous une règle (monastique ou canoniale).
 
 **concile**, n. m. : assemblée des évêques de l'Église catholique. *Le concile de Nicée* (325).
 
