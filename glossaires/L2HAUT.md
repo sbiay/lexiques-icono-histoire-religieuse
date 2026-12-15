@@ -53,7 +53,7 @@ Plan :
 
 **mosaïque**, n. f. : technique de peinture par assemblage de tesselles (n. f.), petites pièces rapportées multicolores (pierre, marbre, pâte de verre, etc.).
 
-**orfèvrerie**, n. f. : fabrication d'objets de parure ou de décoration en métaux précieux finement travaillés ; art de fabriquer de tels objets<note info="CNRTL"/>.
+**orfèvrerie**, n. f. : fabrication d'objets de parure ou de décoration en métaux précieux finement travaillés<note info="CNRTL"/>, associant généralement le travail de ces métaux à l'insertion d'éléments rapportés (pierres précieuses ou semi-précieuses, émaux, éléments de remploi).
 
 <!--
 **tempéra**, n. f. : technique de peinture utilisant comme agglutinant du blanc ou du jaune d'œuf. Synonyme : détrempe.
